@@ -2,7 +2,7 @@
 name: "Protocol change"
 about: "A change to what a client and the server say to each other"
 title: ''
-labels: protocol
+labels: area:protocol
 ---
 
 <!-- Both ends of the protocol live in this repository: the types and transports in `virtx-core/`, the servers in `virtx-server-stdio/` and `virtx-server-tcp/`. A change to the wire is agreed here first, then made to both ends in one pull request. CONTRIBUTING.md has the rule. -->
